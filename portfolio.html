@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rudra | Creative Portfolio</title>
+
+    <style>
+        /* -------- GLOBAL STYLING -------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #12001f;
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 40px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    background: linear-gradient(135deg,#1a002b,#24003d);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 35px rgba(179,0,255,0.5);
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.header {
+    text-align: center;
+}
+
+.header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #b300ff;
+    box-shadow: 0 0 25px #b300ff;
+    transition: 0.4s;
+    object-fit:cover;
+}
+
+.header img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 45px #d966ff;
+}
+
+.header h1 {
+    margin-top: 15px;
+    font-size: 2rem;
+    text-shadow: 0 0 12px #b300ff;
+}
+
+.header p {
+    font-size: 1.1rem;
+    opacity: 0.85;
+}
+
+.section {
+    margin-top: 35px;
+    padding: 20px;
+    border-left: 4px solid #b300ff;
+    background: #24003d;
+    border-radius: 10px;
+    box-shadow: 0 0 18px rgba(179,0,255,0.3);
+}
+
+.section h2 {
+    color: #d966ff;
+    margin-bottom: 10px;
+}
+
+ul li {
+    margin: 6px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 24px;
+    color: #12001f;
+    font-weight: bold;
+    border-radius: 8px;
+    background: linear-gradient(45deg,#b300ff,#d966ff);
+    transition: 0.3s;
+    box-shadow: 0 0 20px rgba(179,0,255,0.6);
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 35px rgba(217,102,255,0.8);
+}
+
+.social a {
+    margin-right: 14px;
+    color: #d966ff;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    color: white;
+    text-shadow: 0 0 12px #d966ff;
+}
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <div class="header">
+            <img src="rudra 4.jpg" alt="My Photo">
+            <h1>Rudra Abhishek Tiwari</h1>
+            <p>Creative Developer | Designer | Student</p>
+        </div>
+
+        <!-- BIO -->
+        <div class="section">
+            <h2>About Me</h2>
+            <p>
+                I am Rudra, a passionate learner who loves building creative web pages.
+                I enjoy mixing design with coding to create modern digital experiences.
+                I focus on clean UI, smooth animations, and unique styling.
+            </p>
+        </div>
+
+        <!-- SKILLS -->
+        <div class="section">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML, CSS, Basic JavaScript</li>
+                <li>Front-End UI Designing</li>
+                <li>Python & C Programming</li>
+                <li>Photoshop & Creative Editing</li>
+            </ul>
+        </div>
+
+        <!-- NATURE -->
+        <div class="section">
+            <h2>My Nature</h2>
+            <ul>
+                <li>Creative Thinker</li>
+                <li>Calm & Positive</li>
+                <li>Fast Learner</li>
+                <li>Dedicated & Hardworking</li>
+            </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="section">
+            <h2>Contact</h2>
+            <p>Email: imthecyberwizard@gmail.com</p>
+
+            <div class="social">
+                <a href="https://www.instagram.com/_sanatani__rudra">Instagram</a>
+                <a href="https://www.linkedin.com/in/rudra-tiwari-303a87298?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a>
+                <a href="https://github.com/Raxxes">GitHub</a>
+            </div>
+
+            <a class="btn" href="#">Hire Me</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

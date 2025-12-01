@@ -1,0 +1,124 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Rudra | Home</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome for icons -->
+  <script src="https://kit.fontawesome.com/a2d9f1b5d7.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- animated backgrounds -->
+  <div class="bg-animation"></div>
+  <div class="bg-lines"></div>
+
+  <!-- PRELOADER -->
+  <div id="preloader"><div class="preloader-inner"><i class="fas fa-infinity" style="font-size:28px;color:var(--accent)"></i></div></div>
+
+  <!-- NAV / HEADER -->
+  <header class="header">
+    <div class="brand">
+      <div class="logo">R</div>
+      <div style="line-height:1">
+        <div style="font-weight:800">Rudra</div>
+        <div style="font-size:12px;color:var(--muted)">Web Developer</div>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="profile.html">My Profile</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About</a>
+      <div class="toggle" style="margin-left:8px">
+        <button id="theme-toggle" title="Toggle theme"><i class="fas fa-adjust"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONTENT -->
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Hi, I'm <span style="color:var(--accent)">Rudra</span></h1>
+        <div style="margin:8px 0">
+          <p class="kv">I build clean, modern websites and UI interfaces.</p>
+        </div>
+
+        <p style="max-width:60ch;color:var(--muted)">
+          I combine design sense and frontend skills to create fast and beautiful web experiences.
+        </p>
+
+        <div class="actions">
+          <button class="btn btn-primary" onclick="goTo('profile')">View Profile</button>
+          <a class="btn" href="portfolio.html">My Work</a>
+        </div>
+
+        <div style="margin-top:18px">
+          <span class="kv">I am&nbsp;</span>
+          <span class="typewriter" data-words='["a Front-End Dev","a UI Explorer","a Quick Learner"]' data-wait="1400"></span>
+        </div>
+      </div>
+
+      <aside class="profile-card">
+        <img src="rudra 5.jpg" alt="Rudra photo">
+        <h3>Rudra Abhishek</h3>
+        <p class="kv">Student & Frontend Enthusiast</p>
+
+        <div class="socials" style="margin-top:12px">
+          <a href="https://www.instagram.com/_sanatani__rudra" title="Instagram" target="_blank"><img src="insta.gif" class="social-img"> <i class="fab fa-instagram"></i></a>
+          <a href="https://github.com/Raxxes" title="GitHub" target="_blank"> <img src ="git.gif"<i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/rudra-tiwari-303a87298?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" title="LinkedIn" target="_blank"><img src="linkdin.gif"<i class="fab fa-linkedin"></i></a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Creative Portfolio</h3>
+          <p class="kv">A modern single-page portfolio with animations and dark mode.</p>
+        </div>
+        <div class="card">
+          <h3>Interactive UI</h3>
+          <p class="kv">UI experiments using CSS and JS with hover effects.</p>
+        </div>
+        <div class="card">
+          <h3>Practice Projects</h3>
+          <p class="kv">Assignments and small projects: forms, games, utilities.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Get in touch</h2>
+      <p class="kv">You can reach me via social links or add contact form on About page.</p>
+    </section>
+
+    <div class="footer">
+      <p>© 2025 Rudra — built with HTML, CSS & JS</p>
+    </div>
+  </main>
+<script src="script.js"></script>
+      <form action="https://formsubmit.co/your-email@gmail.com" method="POST">
+
+  <input type="text" name="name" placeholder="Your Name" required>
+
+  <input type="email" name="email" placeholder="Your Email" required>
+
+  <textarea name="message" placeholder="Your Message" required></textarea>
+
+  <!-- Extra settings -->
+  <input type="hidden" name="_subject" value="New Portfolio Message">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+
+  <button type="submit">Send Message</button>
+</form>
+  
+</body>
+</html>
